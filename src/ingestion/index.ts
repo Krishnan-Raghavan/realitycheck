@@ -1,0 +1,36 @@
+export {
+  decodeCsvBuffer,
+  MAX_CSV_BYTES,
+  MAX_CSV_ROWS,
+  MIN_DATE_ISO,
+  parseDateString,
+  parseStatementCsv,
+  type ColumnMap,
+  type CsvErrorCode,
+  type CsvParseError,
+  type ParseCsvOptions,
+  type ParseCsvResult,
+} from './csv.js';
+export {
+  applyUserUpdate,
+  computeStatementTotals,
+  normaliseTransactions,
+  type NormaliseOptions,
+  type NormaliseResult,
+  type RecurringGroup,
+  type RefundLink,
+  type TransactionTotals,
+  type UserTransactionPatch,
+} from './normalise.js';
+export {
+  CARD_REPAYMENT_PATTERN,
+  CATEGORY_RULES,
+  classifyDescription,
+  inferMerchant,
+  isTransferDescription,
+  normaliseDescription,
+  PAYMENT_MODE_PREFIX_PATTERN,
+  REFUND_DESCRIPTION_PATTERN,
+  TRANSFER_DESCRIPTION_PATTERN,
+  type CategoryRule,
+} from './rules.js';

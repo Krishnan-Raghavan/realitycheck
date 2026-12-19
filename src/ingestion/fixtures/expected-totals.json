@@ -1,0 +1,78 @@
+{
+  "method": "Computed independently using Python stdlib csv + decimal.Decimal integer-paise arithmetic (no imports from src/).",
+  "files": {
+    "sample-a.csv": {
+      "fileName": "sample-a.csv",
+      "rowsRead": 70,
+      "rowsAccepted": 68,
+      "rowsRejected": [
+        {
+          "row": 39,
+          "reason": "Debit and credit both populated"
+        },
+        {
+          "row": 44,
+          "reason": "Neither debit nor credit populated"
+        }
+      ],
+      "duplicateCount": 1,
+      "activeCount": 67,
+      "transferCount": 1,
+      "cardRepaymentCount": 1,
+      "refundCount": 1,
+      "dateRange": {
+        "from": "2026-09-01",
+        "to": "2026-11-29"
+      },
+      "monthsCovered": 3,
+      "totalDebitsPaise": "21532600",
+      "totalCreditsPaise": "28749900",
+      "expenseDebitsPaise": "20032600",
+      "expenseDebitsWithCardStatementPaise": "18187600",
+      "byCategoryPaise": {
+        "debt_repayment": "11595000",
+        "dining": "2957000",
+        "entertainment": "1513700",
+        "groceries": "307000",
+        "other": "120000",
+        "shopping": "3034900",
+        "transport": "90000",
+        "utilities": "415000"
+      }
+    },
+    "sample-b.csv": {
+      "fileName": "sample-b.csv",
+      "rowsRead": 61,
+      "rowsAccepted": 60,
+      "rowsRejected": [
+        {
+          "row": 22,
+          "reason": "Date could not be read"
+        }
+      ],
+      "duplicateCount": 1,
+      "activeCount": 59,
+      "transferCount": 1,
+      "cardRepaymentCount": 1,
+      "refundCount": 1,
+      "dateRange": {
+        "from": "2026-09-01",
+        "to": "2026-11-29"
+      },
+      "monthsCovered": 3,
+      "totalDebitsPaise": "16404500",
+      "totalCreditsPaise": "24185000",
+      "expenseDebitsPaise": "15404500",
+      "expenseDebitsWithCardStatementPaise": "14204500",
+      "byCategoryPaise": {
+        "debt_repayment": "8400000",
+        "dining": "2434000",
+        "entertainment": "1164700",
+        "groceries": "289000",
+        "other": "110000",
+        "shopping": "2807000",
+        "utilities": "199800"
+      }
+    }
+  }
+}
