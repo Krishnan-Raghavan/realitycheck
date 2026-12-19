@@ -1182,3 +1182,4 @@ The build is done when all of the following are true:
 - Whether the organisers provide Gemini credit or require your own key. Plan for your own key.
 - The organisers' schedule and whether a 3-slide pitch is required on the day.
 - Whether the judging criteria emphasise AI usage, design, or deployment. Adjust the emphasis of the pitch, not the scope.
+- S0 Cloud Run deploy deferred until billing is confirmed; required before S10.
